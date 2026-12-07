@@ -17,3 +17,7 @@ All tools run in the browser. No sign-up, no data upload.
 ## Audio sources
 
 Recording credits are listed on the site's `/credits` page.
+
+## Reference
+
+- [Pinyin Quick Reference](PINYIN-REFERENCE.md) - initials, finals, tones, spelling rules, and common trouble spots for English speakers.
